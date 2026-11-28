@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋! My name is Arthur Ramos</h1>
 
 <p align="center">
-  Junior Backend Developer | Python | FastAPI | Flask | SQL | REST APIs
+  Junior data analyst | Python | FastAPI | SQL | REST APIs
 
 </p>
 
@@ -12,7 +12,7 @@
 ---
 
 <p align="center">
-Estudante de programação com foco em desenvolvimento <strong>Backend em Python</strong>, estudando há 2 anos e aprofundando conhecimentos em <strong>APIs, automação, bancos de dados</strong> e <strong>boas práticas de código</strong>.<br>
+Estudante de programação com foco em desenvolvimento <strong>Backend em Python e Analise de Dados</strong>, estudando há 2 anos e aprofundando conhecimentos em <strong>APIs, automação, bancos de dados</strong> e <strong>boas práticas de código</strong>.<br>
 Tenho experiência em projetos pessoais e acadêmicos utilizando <strong>Python, Flask, FastAPI, SQL</strong> e <strong>Git</strong>.<br>
 Busco minha primeira oportunidade como <strong>Desenvolvedor Backend Júnior</strong>, onde possa aplicar minhas habilidades, aprender com profissionais experientes e contribuir para soluções eficientes e escaláveis.
 </p>
