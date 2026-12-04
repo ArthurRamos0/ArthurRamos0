@@ -1,8 +1,6 @@
-\<h1 align="center">Olá, eu sou Arthur Ramos! 👋\</h1>
+# Olá, eu sou Arthur Ramos! 👋
 
-\<p align="center">
-&#x20; \<strong>Python Developer | Backend | Automation | SQL\</strong>
-\</p>
+**Python Developer | Backend | Automation | SQL**
 
 ---
 
@@ -28,43 +26,29 @@ Atualmente, busco minha primeira oportunidade profissional na área de tecnologi
 
 ### Linguagens e tecnologias Web
 
-\<div align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,html,css](https://skillicons.dev/icons?i=python,javascript,html,css)" />
-\</div>
+![Skills](https://skillicons.dev/icons?i=python,javascript,html,css)
 
 ### Backend e automação
 
-\<div align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,flask](https://skillicons.dev/icons?i=fastapi,flask)" />
-\</div>
+![Backend](https://skillicons.dev/icons?i=fastapi,flask)
 
-\<div align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)" />
-\</div>
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### Banco de dados
 
-\<div align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" />
-\</div>
+![Database](https://skillicons.dev/icons?i=mysql,sqlite)
 
-\<div align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)" />
-\</div>
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 ### Ferramentas de desenvolvimento
 
-\<div align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github](https://skillicons.dev/icons?i=vscode,git,github)" />
-\</div>
+![Tools](https://skillicons.dev/icons?i=vscode,git,github)
 
 ### Inteligência artificial
 
-\<div align="center">
-&#x20; \<img src="[https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)" />
-\</div>
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 ---
 
@@ -90,11 +74,10 @@ O projeto surgiu de uma necessidade real de reduzir tarefas manuais e facilitar 
 
 **Tecnologias:**
 
-\<div>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,sqlite](https://skillicons.dev/icons?i=python,sqlite)" />
-&#x20; \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)" />
-\</div>
+![Stack](https://skillicons.dev/icons?i=python,sqlite)
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ---
 
@@ -118,32 +101,22 @@ O sistema centraliza informações dos aparelhos e apresenta indicadores finance
 
 **Tecnologias:**
 
-\<div>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript](https://skillicons.dev/icons?i=html,css,javascript)" />
-\</div>
-
-\
+![Stack](https://skillicons.dev/icons?i=html,css,javascript)
 
 ---
 
 ## 📫 Contato
 
-\<div align="center"> \<a href="[https://www.linkedin.com/in/arthurramosdev](https://www.linkedin.com/in/arthurramosdev)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" /> \</a> \</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthurramosdev)
 
 ---
 
 ## 🐍 Contributions
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/ArthurRamos0/ArthurRamos0/output/snake.svg](https://raw.githubusercontent.com/ArthurRamos0/ArthurRamos0/output/snake.svg)" alt="Snake animation" />
-\</p>
+![Snake animation](https://raw.githubusercontent.com/ArthurRamos0/ArthurRamos0/output/snake.svg)
 
 ---
 
-\<p align="center">
-&#x20; Construindo soluções, aprendendo continuamente e evoluindo a cada projeto.
-\</p>
+*Construindo soluções, aprendendo continuamente e evoluindo a cada projeto.*
 
-\<div>
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient](https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient)" />
-\</div>
+![Separator](https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient)
