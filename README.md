@@ -70,7 +70,7 @@ O projeto surgiu de uma necessidade real de reduzir tarefas manuais e facilitar 
 - Controle de integridade e duplicidade com SHA-256.
 - Persistência de dados com SQLite.
 - Interface gráfica com CustomTkinter.
-- 137 testes automatizados aprovados na última validação.
+- 142 testes automatizados aprovados.
 
 **Tecnologias:**
 
